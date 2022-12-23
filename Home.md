@@ -12,11 +12,12 @@
 
 ![image](https://user-images.githubusercontent.com/31155244/208209609-e530f009-12bb-4c8e-bc40-efd170dccb57.png)
 
-5. В методах, где потребуется внедрять зависимости, необходимо пометить атрибутом [`InjectAsset`](https://github.com/koliadrot/DI/blob/develop/Assets/UnityDev/DI/Scripts/InjectAssetAttribute.cs);
+5. В методах, где потребуется внедрять зависимости, необходимо пометить атрибутом [`Inject`](https://github.com/koliadrot/DI/blob/develop/Assets/UnityDev/DI/Scripts/InjectAttribute.cs);
 
-![image](https://user-images.githubusercontent.com/31155244/208209714-b7c1a398-2584-4f35-ad3b-30994827fd1c.png)
+![image](https://user-images.githubusercontent.com/31155244/209406402-2ec92bd6-1212-4b0e-a370-ca1237369cde.png)
 
-6. Если требуется внедрить зависимость в процессе работы приложения в созданном префабе, то необходимо создавать префаб через метод `DIInstantiate` в классе расширения [`Extensions`](https://github.com/koliadrot/DI/blob/develop/Assets/UnityDev/DI/Scripts/Extensions.cs).
+6. Если требуется внедрить зависимость в процессе работы приложения в созданном префабе, то необходимо создавать префаб через метод `InstantiateObject` у 
+ контейнера зависимостей [`DIContanier`](https://github.com/koliadrot/DI/blob/develop/Assets/UnityDev/DI/Scripts/DIContanier.cs).
 
-* **Инжекция зависимостей работает только в методы и только для классов производных от MonoBehaviour**
+* **Инжекция зависимостей работает только в методы**
 * В проекте имеется демо сцена с презентацией работоспособности плагина;
